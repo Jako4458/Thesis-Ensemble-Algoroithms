@@ -1,0 +1,14 @@
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore experiment results
+experiments/*
+
+# Ignore all data except overview.yaml
+data/*
+!data/overview.yaml
+
+# Ignore system files
+.DS_Store
+Thumbs.db
